@@ -9,4 +9,10 @@
 
 ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot.png)
 
-* Before using any of the functions on the library, you have to initialize de scoreList array with the **InitList()** function. **Otherwhise, the other functions won't be available to be used**.
+
+* Before using any of the functions on the library, you have to initialize de scoreList array with the **`InitList()`** function. **Otherwhise, the other functions won't be available to be used**.
+
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot2.png)
+
+
+# Functions
