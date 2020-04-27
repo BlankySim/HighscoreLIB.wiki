@@ -14,23 +14,41 @@
 
 ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot2.png)
 
+The slots will be filled with **Empty** names and scores of **0**
 
 # Functions
 
 
 * **`WriteInPosition()`**: this function takes as parameters the list itself, a position of the list, a new name to be placed and it correspondent score. It writes the new name and score in the position indicated as parameter. **If there is a score allready in that position it will be overwrited**.
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot3.png)
 
 
-* **`DeletePosition()`**:
+
+* **`DeletePosition()`**: this function takes as parameters the list itself and a position of the list. It will erase any score placed in the indicated position. The erased slot will contain a **Empty** name and a score of **0**
+
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot4.png)
+
 
 
 * **`DeleteAll()`**:
 
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot5.png)
+
+
+
 
 * **`EnterNewScore()`**:
+
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot6.png)
+
 
 
 * **`GetHighestScore()`**:
 
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot7.png)
+
+
 
 * **`GetPositionScore()`**:
+
+![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot8.png)
