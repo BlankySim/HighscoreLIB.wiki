@@ -16,3 +16,21 @@
 
 
 # Functions
+
+
+* **`WriteInPosition()`**: this function takes as parameters the list itself, a position of the list, a new name to be placed and it correspondent score. It writes the new name and score in the position indicated as parameter. **If there is a score allready in that position it will be overwrited**.
+
+
+* **`DeletePosition()`**:
+
+
+* **`DeleteAll()`**:
+
+
+* **`EnterNewScore()`**:
+
+
+* **`GetHighestScore()`**:
+
+
+* **`GetPositionScore()`**:
