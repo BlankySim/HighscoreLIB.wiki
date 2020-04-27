@@ -25,7 +25,8 @@ The slots will be filled with **Empty** names and scores of **0**.
 
 
 * **`DeletePosition()`**: this function takes as parameters the list itself and a position of the list. It will erase any score placed in the indicated position. The erased slot will contain a **Empty** name and a score of **0**.
-![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot4.png)
+
+     ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot4.png)
 
 
 
