@@ -4,6 +4,8 @@
 
 * The functions of the libray are ment to be used with arrays of **Score** structure of **10 slots**.
 
+* The functions of the libray use the **`namespace highscore`**
+
 * Both the Score structure and the array of scores are allready declared and defined to be used.
 
 
