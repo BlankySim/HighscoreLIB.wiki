@@ -7,12 +7,12 @@
 * Both the Score structure and the array of scores are allready declared and defined to be used.
 
 
-![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot.png)
+   ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot.png)
 
 
 * Before using any of the functions on the library, you have to initialize de scoreList array with the **`InitList()`** function. **Otherwhise, the other functions won't be available to be used**.
 
-![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot2.png)
+   ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot2.png)
 
 The slots will be filled with **Empty** names and scores of **0**.
 
@@ -36,18 +36,18 @@ The slots will be filled with **Empty** names and scores of **0**.
 
 
 
-* **`EnterNewScore()`**:
+* **`EnterNewScore()`**: this function takes as parameters the list itself, a new name to be placed and it correspondent score. It will write the new name and scores in the first **Empty** slot it finds. If there's not any **Empty** slot, it will be placed in the score list erasing the lowest score.
 
- ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot6.png)
-
-
-
-* **`GetHighestScore()`**:
-
- ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot7.png)
+   ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot6.png)
 
 
 
-* **`GetPositionScore()`**:
+* **`GetHighestScore()`**: it only takes the list as parameter and it returns the highest score structure in the list.
 
- ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot8.png)
+   ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot7.png)
+
+
+
+* **`GetPositionScore()`**: it takes the list and a postition as parameters. This function will return the score structure placed in the indicated position.
+
+   ![](https://github.com/BlankySim/HighscoreLIB/blob/master/Images/ScreenShot8.png)
